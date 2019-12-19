@@ -1,0 +1,1 @@
+This world is a judgemental fuck,getting voyereustic pleasure out of others,parroting a said line,the reason why Goebbels flourished,unoriginal in thinking,this is to you fuckers,villianising what fits your peasized brains,fuck you all
