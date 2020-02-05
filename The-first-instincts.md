@@ -1,8 +1,16 @@
-Do not trust people.
-Make the most of your limitations
-Nobody loves you or can ever love you,it's a fraud if someone says so,don't fall in trap,theres a hidden motive
-Get life on track,lead a balanced life
-Family will help you always ,outside world has a different value system,don't let it cause a wedge between the family,it's all false
-It's time to fight back and rise again
-Father is the most intelligent person.period.
-The enemy of 3 years is checkmate,and the damage has been restricted to little,some mental realignment needed
+I've fucked it up
+Father was the villian all through
+Took revenge on me
+Is puppet of stepmom
+Destroyed lives for fun
+Does not consider me son
+
+Brought me back from Mumbai in 2004 on stepmoms words and my mental setup is shit all through
+
+This has been the reason I've been so anxious all my life,the backstabbing has made me distrustful of everything
+Don't have any self-confidence
+Been treated shit all through and the mind has considered being treated shit as the norm
+Need to get out of this rut somehow
+Confidence is rockbottom
+And all these backstabbing nightmares are haunting every moment
+I have bad blood
